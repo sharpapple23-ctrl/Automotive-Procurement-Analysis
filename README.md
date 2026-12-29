@@ -4,19 +4,21 @@ An end-to-end automotive procurement analytics project using **Python, PostgreSQ
 
 The project uses a **synthetic dataset of 5,000 purchase orders**, created for learning and portfolio purposes.
 
+
 ## Power BI Dashboard
 
-### Executive Overview
-![Executive Overview](Executive_Overview.png)
+### 1. Executive Overview
+<img src="Executive_Overview.png" alt="Executive Overview Dashboard" width="800">
 
-### Supplier Analysis
-![Supplier Analysis](Supplier_Analysis.png)
+### 2. Supplier Analysis
+<img src="Supplier_Analysis.png" alt="Supplier Analysis Dashboard" width="800">
 
-### Product Analysis
+### 3. Product Analysis
 <img src="Product_Analysis.png" alt="Product Analysis Dashboard" width="800">
 
-### Pricing & Cost Analysis
-![Pricing & Cost Analysis](Pricing_Cost_Analysis.png)
+### 4. Pricing & Cost Analysis
+<img src="Pricing_Cost_Analysis.png" alt="Pricing and Cost Analysis Dashboard" width="800">
+
 
 ## Project Overview
 
