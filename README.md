@@ -13,7 +13,7 @@ The project uses a **synthetic dataset of 5,000 purchase orders**, created for l
 ![Supplier Analysis](Supplier_Analysis.png)
 
 ### Product Analysis
-![Product Analysis](Product_Analysis.png)
+<img src="Product_Analysis.png" alt="Product Analysis Dashboard" width="800">
 
 ### Pricing & Cost Analysis
 ![Pricing & Cost Analysis](Pricing_Cost_Analysis.png)
