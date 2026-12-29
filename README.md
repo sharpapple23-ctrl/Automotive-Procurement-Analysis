@@ -1,68 +1,72 @@
+# Automotive Procurement Analysis
 
-# Automotive Procurement Analysis | Python, PostgreSQL & Power BI
+An end-to-end automotive procurement analytics project using **Python, PostgreSQL, SQL, and Power BI** to analyse purchasing activity, supplier performance, product spending, and price variation.
 
-## Project Overview
-An end-to-end automotive procurement analytics project demonstrating how Python, PostgreSQL and Power BI can be used together to analyse purchasing activity, supplier performance, product costs and pricing variation.
-
-The project uses a synthetic dataset of 5,000 purchase orders created for portfolio and learning purposes.
-
-## Tools & Technologies
-- **Python:** Pandas, NumPy and Matplotlib for dataset creation, analysis and visualisation.
-- **PostgreSQL:** SQL queries, aggregations, grouping, sorting and database views.
-- **Power BI:** Interactive dashboards, KPI cards, charts, tables and slicers.
-- **GitHub:** Version control and project documentation.
-
-## Project Workflow
-1. Generated and analysed procurement data using Python.
-2. Exported the dataset to CSV.
-3. Imported the data into PostgreSQL and performed SQL analysis.
-4. Created SQL views for supplier, category and monthly spending.
-5. Built a four-page interactive Power BI report.
-
-## Key Performance Indicators
-
-| KPI | Result |
-| --- | ---: |
-| Total Purchase Orders | 5,000 |
-| Total Procurement Spend | 164.73M |
-| Total Quantity Purchased | 1,289,461 |
-| Average Order Value | 32,945.35 |
-| Average Unit Price | 126.86 |
-
-Values are based on synthetic data; no real business or supplier information is represented.
+The project uses a **synthetic dataset of 5,000 purchase orders**, created for learning and portfolio purposes.
 
 ## Power BI Dashboard
 
-### 1. Executive Overview
-Tracks overall procurement spending, purchase orders, quantities, monthly spending trends, category spending and supplier spending.
+### Executive Overview
+![Executive Overview](Executive_Overview.png)
 
-### 2. Supplier Analysis
-Compares supplier spending, contribution percentages, average order values and purchase order volumes.
+### Supplier Analysis
+![Supplier Analysis](Supplier_Analysis.png)
 
-### 3. Product Analysis
-Analyses product-level spending, purchased quantities, average unit prices and order volumes.
+### Product Analysis
+![Product Analysis](Product_Analysis.png)
 
-### 4. Pricing & Cost Analysis
-Compares minimum, average and maximum unit prices across products, highlighting pricing differences and opportunities for further investigation.
+### Pricing & Cost Analysis
+![Pricing & Cost Analysis](Pricing_Cost_Analysis.png)
 
-## Selected Findings
-- Gearbox is the highest-spending product, accounting for approximately half of total procurement spend.
-- Gearbox has the highest average unit price at 649.80.
-- Gearbox also has the largest product-level price range, from 400 to 900.
-- Spark Plugs have the lowest average unit price at 10.04.
+## Project Overview
 
-These are descriptive findings from synthetic data, not validated purchasing recommendations.
+This project demonstrates an end-to-end procurement analytics workflow, from generating and preparing data in Python to querying it in PostgreSQL and building interactive dashboards in Power BI.
+
+The analysis focuses on procurement spending, purchasing trends, supplier contributions, product demand, and unit price variation.
+
+## Tools & Technologies
+
+- **Python:** pandas, NumPy, and Matplotlib for data generation, analysis, and visualisation.
+- **PostgreSQL / SQL:** Data storage, aggregation, querying, and analytical views.
+- **Power BI:** Interactive dashboards, KPI cards, charts, tables, and slicers.
+- **GitHub:** Project documentation and portfolio presentation.
+
+## Project Workflow
+
+1. Generated 5,000 synthetic automotive purchase orders using Python.
+2. Calculated procurement KPIs and explored purchasing trends.
+3. Exported the dataset to CSV.
+4. Imported the data into PostgreSQL and performed SQL analysis using aggregations and grouping.
+5. Created SQL views for supplier, category, and monthly spending.
+6. Built a four-page Power BI dashboard to present the findings.
+
+## Key Findings
+
+- **Total purchase orders:** 5,000
+- **Total procurement spend:** 164.73 million (dataset units)
+- **Total quantity purchased:** 1,289,461 units
+- **Average order value:** 32,945.35
+- **Average unit price:** 126.86
+- **Highest-spending product:** Gearbox
+- **Highest average unit price:** Gearbox, at 649.80
+- **Largest product unit-price range:** Gearbox, from 400 to 900
+
+These findings are based on simulated data and should not be interpreted as actual company procurement performance.
 
 ## Repository Files
-- `Automotive Procurement Analysis.ipynb` — Python notebook.
-- `automotive_procurement.csv` — Synthetic purchase order dataset.
-- `Automotive_Procurement_Analysis.sql` — PostgreSQL analysis queries.
-- `Automotive Procurement Dashboard.pbix` — Interactive Power BI report.
-- `README.md` — Project documentation.
 
-## Skills Demonstrated
-Data generation, data analysis, SQL querying, procurement KPI development, supplier analysis, pricing analysis, data visualisation and business intelligence reporting.
+| File | Description |
+|---|---|
+| `Automotive Procurement Analysis.ipynb` | Python notebook |
+| `Automotive_Procurement_Analysis.sql` | PostgreSQL queries and views |
+| `Automotive Procurement Dashboard.pbix` | Interactive Power BI report |
+| `automotive_procurement.csv` | Synthetic procurement dataset |
+| `Executive_Overview.png` | Executive dashboard screenshot |
+| `Supplier_Analysis.png` | Supplier dashboard screenshot |
+| `Product_Analysis.png` | Product dashboard screenshot |
+| `Pricing_Cost_Analysis.png` | Pricing dashboard screenshot |
 
 ## Project Purpose
-This portfolio project demonstrates an end-to-end analytical workflow and the ability to translate procurement data into understandable business insights.
+
+This project was developed to practise and demonstrate practical data analytics skills across Python, SQL, and Power BI, with a focus on procurement and supply chain analytics.
 
