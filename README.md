@@ -11,7 +11,7 @@ The project uses a **synthetic dataset of 5,000 purchase orders**, created for l
 <img src="Executive_Overview.png" alt="Executive Overview Dashboard" width="800">
 
 ### 2. Supplier Analysis
-<img src="Supplier_Analysis.png" alt="Supplier Analysis Dashboard" width="800">
+<img src="Supplier_Performance_Dashboard.png" alt="Supplier Analysis Dashboard" width="800">
 
 ### 3. Product Analysis
 <img src="Product_Analysis.png" alt="Product Analysis Dashboard" width="800">
